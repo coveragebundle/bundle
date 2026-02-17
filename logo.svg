@@ -1,0 +1,28 @@
+<svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background gradient -->
+  <defs>
+    <linearGradient id="bgGradient" x1="0" y1="0" x2="40" y2="40" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#B9B3F8"/>
+      <stop offset="100%" stop-color="#FF4D4D"/>
+    </linearGradient>
+    <linearGradient id="iconGradient" x1="0" y1="0" x2="40" y2="40" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.9"/>
+    </linearGradient>
+  </defs>
+  
+  <!-- Rounded rectangle background -->
+  <rect width="40" height="40" rx="12" fill="url(#bgGradient)"/>
+  
+  <!-- Bundle/Package icon - representing "bundled coverage" -->
+  <g transform="translate(8, 8)">
+    <!-- Box/Package -->
+    <path d="M12 2L2 7V17L12 22L22 17V7L12 2Z" stroke="url(#iconGradient)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+    <path d="M2 7L12 12L22 7" stroke="url(#iconGradient)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M12 12V22" stroke="url(#iconGradient)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    
+    <!-- Checkmark for "coverage" -->
+    <circle cx="18" cy="6" r="4.5" fill="#A6F0C6"/>
+    <path d="M16.5 6L17.5 7L19.5 5" stroke="#111111" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  </g>
+</svg>

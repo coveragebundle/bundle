@@ -1,0 +1,17 @@
+<svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="faviconGradient" x1="0" y1="0" x2="32" y2="32" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#B9B3F8"/>
+      <stop offset="50%" stop-color="#8AD1FF"/>
+      <stop offset="100%" stop-color="#FF4D4D"/>
+    </linearGradient>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="32" height="32" rx="8" fill="url(#faviconGradient)"/>
+  
+  <!-- Simplified "B" letter for Bundlecoverage -->
+  <path d="M10 8H16C17.6569 8 19 9.34315 19 11C19 12.1046 18.3732 13.0609 17.4648 13.5469C18.3732 14.0391 19 14.9954 19 16.1C19 17.7569 17.6569 19.1 16 19.1H10V8Z" fill="white"/>
+  <path d="M13 8V13H15.5C16.3284 13 17 12.3284 17 11.5C17 10.6716 16.3284 10 15.5 10H13V8Z" fill="#FF4D4D" fill-opacity="0.3"/>
+  <path d="M13 13.5V19H15.8C16.6284 19 17.3 18.3284 17.3 17.5C17.3 16.6716 16.6284 16 15.8 16H13V13.5Z" fill="#8AD1FF" fill-opacity="0.3"/>
+</svg>

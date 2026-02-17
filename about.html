@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Learn about Bundlecoverage - an independent internet and cable assistance platform helping people solve connectivity issues with unbiased guidance.">
+    <title>About Us - Bundlecoverage</title>
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Sticky Call Button -->
+    <a href="tel:8887249799" class="sticky-call-btn" id="stickyCallBtn" title="CALL NOW - (888) 724-9799">
+        <div class="pulse-ring"></div>
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" fill="currentColor"/>
+        </svg>
+    </a>
+
+    <!-- Mobile Bottom Call Bar -->
+    <div class="mobile-call-bar" id="mobileCallBar">
+        <a href="tel:8887249799" class="mobile-call-btn">
+            <span>📞 CALL NOW - (888) 724-9799</span>
+        </a>
+    </div>
+
+    <!-- Call Modal -->
+    <div class="call-modal" id="callModal">
+        <div class="call-modal-content">
+            <button class="close-modal" onclick="closeCallModal()">&times;</button>
+            <div class="modal-inner">
+                <div class="modal-icon">
+                    <div class="icon-glow"></div>
+                    <svg width="48" height="48" viewBox="0 0 24 24" fill="none">
+                        <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" fill="currentColor"/>
+                    </svg>
+                </div>
+                <h3>Speak to a Support Advisor</h3>
+                <p>Get immediate guidance for your internet or cable issues</p>
+                <a href="tel:(888) 724-9799" class="modal-call-btn">
+                    <span class="btn-glow"></span>
+                    (888) 724-9799
+                </a>
+                <p class="modal-trust">Average wait time: Under 2 minutes</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Auto-Popup Modal -->
+    <div class="auto-popup-modal" id="autoPopup">
+        <div class="auto-popup-content">
+            <button class="close-popup" onclick="closeAutoPopup()">&times;</button>
+            <h2>Internet or Cable Not Working?</h2>
+            <p class="popup-subtext">Get instant help for slow internet, outages, setup issues, or cable problems.</p>
+            <p class="popup-phone">📞 (888) 724-9799</p>
+            <a href="tel:8887249799" class="popup-cta-btn">CALL SUPPORT NOW</a>
+            <p class="popup-trust">Quick assistance • No forms • Talk to a real agent</p>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="nav">
+        <div class="container">
+            <div class="nav-content">
+                <a href="index.html" class="logo">
+                    <img src="logo.svg" alt="Bundlecoverage Logo" class="logo-icon">
+                    <span>Bundlecoverage</span>
+                </a>
+                <button class="mobile-menu-toggle" id="mobileMenuToggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                <ul class="nav-links" id="navLinks">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="how-it-works.html">How It Works</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="faq.html">FAQ</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="tel:8887249799" class="nav-cta">CALL NOW - (888) 724-9799</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Hero -->
+    <section class="page-hero">
+        <div class="hero-bg-gradient"></div>
+        <div class="container">
+            <div class="page-hero-content">
+                <h1>About Bundlecoverage</h1>
+                <p>Independent support designed to make connectivity issues disappear</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Mission Section -->
+    <section class="mission-section">
+        <div class="container">
+            <div class="mission-content" data-animate="fade-in">
+                <h2>Our Mission</h2>
+                <p>We believe everyone deserves access to reliable, unbiased support for their internet and cable issues. Bundlecoverage was founded to bridge the gap between complicated technology and the people who use it every day.</p>
+                <p>As an independent third-party assistance platform, we're not tied to any internet provider, cable company, or corporate agenda. This freedom allows us to focus entirely on what matters most: helping you resolve your connectivity issues quickly and effectively.</p>
+                <p>Our team combines technical expertise with genuine empathy, providing guidance that's both practical and easy to understand—no matter your technical skill level.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Values Section -->
+    <section class="values-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Our Core Values</h2>
+                <p>The principles that guide everything we do</p>
+            </div>
+            <div class="values-grid">
+                <div class="value-card" data-animate="reveal">
+                    <div class="value-icon"></div>
+                    <h3>Independence</h3>
+                    <p>We maintain complete independence from all service providers, ensuring our advice is always unbiased and focused solely on your best interests.</p>
+                </div>
+                <div class="value-card" data-animate="reveal">
+                    <div class="value-icon"></div>
+                    <h3>Transparency</h3>
+                    <p>We're upfront about what we can and cannot do, our pricing, and our limitations. No hidden agendas, no surprise fees—just honest service.</p>
+                </div>
+                <div class="value-card" data-animate="reveal">
+                    <div class="value-icon"></div>
+                    <h3>Accessibility</h3>
+                    <p>Technology shouldn't be exclusive. We explain things in plain language and adapt our guidance to match your comfort level with tech.</p>
+                </div>
+                <div class="value-card" data-animate="reveal">
+                    <div class="value-icon"></div>
+                    <h3>Reliability</h3>
+                    <p>When you reach out, we're there. Our 24/7 availability and fast response times mean you can count on us when issues arise.</p>
+                </div>
+                <div class="value-card" data-animate="reveal">
+                    <div class="value-icon"></div>
+                    <h3>Empathy</h3>
+                    <p>We understand how frustrating connectivity issues can be. Our advisors listen first, judge never, and work patiently until you have a solution.</p>
+                </div>
+                <div class="value-card" data-animate="reveal">
+                    <div class="value-icon"></div>
+                    <h3>Excellence</h3>
+                    <p>We're committed to continuous improvement—learning from every interaction to provide better service and more effective guidance.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Independent Section -->
+    <section class="why-independent">
+        <div class="section-bg-blur"></div>
+        <div class="container">
+            <div class="section-header">
+                <h2>Why Independence Matters</h2>
+                <p>The difference between assistance and advocacy</p>
+            </div>
+            <div class="story-blocks">
+                <div class="story-block" data-animate="reveal">
+                    <div class="story-visual">
+                        <div class="story-image image-1"></div>
+                    </div>
+                    <div class="story-content">
+                        <h3>No Corporate Interests</h3>
+                        <p>Unlike provider support teams, we're not incentivized to push upgrades, upsells, or specific solutions. Our only goal is solving your problem in the way that works best for you.</p>
+                    </div>
+                </div>
+                <div class="story-block reverse" data-animate="reveal">
+                    <div class="story-visual">
+                        <div class="story-image image-2"></div>
+                    </div>
+                    <div class="story-content">
+                        <h3>Multi-Provider Expertise</h3>
+                        <p>Because we're independent, we've developed knowledge across all major providers and technologies. We can help regardless of who your ISP or cable company is.</p>
+                    </div>
+                </div>
+                <div class="story-block" data-animate="reveal">
+                    <div class="story-visual">
+                        <div class="story-image image-3"></div>
+                    </div>
+                    <div class="story-content">
+                        <h3>Your Advocate</h3>
+                        <p>When issues require escalation to your provider, we help you understand your options, prepare for conversations, and navigate the process effectively.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Commitment Section -->
+    <section class="transparency-section">
+        <div class="ambient-overlay"></div>
+        <div class="container">
+            <div class="section-header">
+                <h2>Our Commitment to You</h2>
+                <p>What you can always expect from Bundlecoverage</p>
+            </div>
+            <div class="transparency-grid">
+                <div class="transparency-col do-col" data-animate="slide-in">
+                    <div class="col-header">
+                        <div class="header-icon do-icon"></div>
+                        <h2>What We Promise</h2>
+                    </div>
+                    <ul class="transparency-list">
+                        <li>Honest, unbiased guidance always</li>
+                        <li>Clear communication in plain language</li>
+                        <li>Transparent pricing disclosed upfront</li>
+                        <li>Patient support at your pace</li>
+                        <li>24/7 availability when you need us</li>
+                        <li>Confidential handling of your information</li>
+                        <li>Continuous improvement of our service</li>
+                    </ul>
+                </div>
+                <div class="transparency-col dont-col" data-animate="slide-in">
+                    <div class="col-header">
+                        <div class="header-icon dont-icon"></div>
+                        <h2>What We'll Never Do</h2>
+                    </div>
+                    <ul class="transparency-list negative">
+                        <li>Claim to be your service provider</li>
+                        <li>Misrepresent our capabilities or limitations</li>
+                        <li>Charge hidden or surprise fees</li>
+                        <li>Share your information without consent</li>
+                        <li>Push unnecessary services or upgrades</li>
+                        <li>Guarantee results we can't deliver</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="independence-statement">
+                <p><strong>Important:</strong> Bundlecoverage is an independent third-party service assistance provider. We are not affiliated with, authorized by, or endorsed by any internet, cable, or telecom service provider. Our role is to provide guidance and support—we do not have direct access to provider systems or accounts.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="conversion-footer">
+        <div class="conversion-bg"></div>
+        <div class="container">
+            <div class="conversion-content">
+                <h2>Experience Independent Support</h2>
+                <p>Let us help you solve your connectivity issues with unbiased, expert guidance</p>
+                <a href="tel:8887249799" class="btn btn-conversion">
+                    <span class="conversion-pulse"></span>
+                    📞 CALL NOW - (888) 724-9799
+                </a>
+                <div class="conversion-features">
+                    <div class="feature-item">
+                        <div class="feature-icon">⚡</div>
+                        <span>Fast Response</span>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon">🎯</div>
+                        <span>Expert Guidance</span>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon">💯</div>
+                        <span>Independent Advice</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="footer-logo">
+                        <img src="logo.svg" alt="Bundlecoverage Logo" class="logo-icon">
+                        <span>Bundlecoverage</span>
+                    </div>
+                    <p>Independent internet and cable assistance platform providing unbiased guidance and support.</p>
+                    <div class="footer-social">
+                        <a href="#" aria-label="Facebook">f</a>
+                        <a href="#" aria-label="Twitter">𝕏</a>
+                        <a href="#" aria-label="LinkedIn">in</a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="how-it-works.html">How It Works</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="faq.html">FAQ</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Legal</h4>
+                    <ul>
+                        <li><a href="privacy.html">Privacy Policy</a></li>
+                        <li><a href="terms.html">Terms & Conditions</a></li>
+                        <li><a href="refund.html">Refund Policy</a></li>
+                        <li><a href="disclaimer.html">Disclaimer</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Get Support</h4>
+                    <p class="footer-phone">📞 (888) 724-9799</p>
+                    <p>Available 24/7</p>
+                    <a href="tel:8887249799" class="btn btn-small">CALL NOW - (888) 724-9799</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <div class="footer-disclaimer">
+                    <p><strong>Important Disclosure:</strong> Bundlecoverage is an independent third-party service assistance provider. We are not affiliated with, authorized by, or endorsed by any internet, cable, or telecom service provider. All trademarks belong to their respective owners.</p>
+                </div>
+                <p class="footer-copyright">&copy; 2026 Bundlecoverage. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

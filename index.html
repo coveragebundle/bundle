@@ -1,0 +1,502 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Independent internet and cable assistance platform. Get quick guidance for WiFi problems, slow internet, cable outages, and setup issues.">
+    <title>Bundlecoverage - Independent Internet & Cable Assistance</title>
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Sticky Call Button -->
+    <a href="tel:8887249799" class="sticky-call-btn" id="stickyCallBtn" title="CALL NOW - (888) 724-9799">
+        <div class="pulse-ring"></div>
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" fill="currentColor"/>
+        </svg>
+    </a>
+
+    <!-- Mobile Bottom Call Bar -->
+    <div class="mobile-call-bar" id="mobileCallBar">
+        <a href="tel:8887249799" class="mobile-call-btn">
+            <span>📞 CALL NOW - (888) 724-9799</span>
+        </a>
+    </div>
+
+    <!-- Call Modal -->
+    <div class="call-modal" id="callModal">
+        <div class="call-modal-content">
+            <button class="close-modal" onclick="closeCallModal()">&times;</button>
+            <div class="modal-inner">
+                <div class="modal-icon">
+                    <div class="icon-glow"></div>
+                    <svg width="48" height="48" viewBox="0 0 24 24" fill="none">
+                        <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" fill="currentColor"/>
+                    </svg>
+                </div>
+                <h3>Speak to a Support Advisor</h3>
+                <p>Get immediate guidance for your internet or cable issues</p>
+                <a href="tel:(888) 724-9799" class="modal-call-btn">
+                    <span class="btn-glow"></span>
+                    (888) 724-9799
+                </a>
+                <p class="modal-trust">Average wait time: Under 2 minutes</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Auto-Popup Modal -->
+    <div class="auto-popup-modal" id="autoPopup">
+        <div class="auto-popup-content">
+            <button class="close-popup" onclick="closeAutoPopup()">&times;</button>
+            <h2>Internet or Cable Not Working?</h2>
+            <p class="popup-subtext">Get instant help for slow internet, outages, setup issues, or cable problems.</p>
+            <p class="popup-phone">📞 (888) 724-9799</p>
+            <a href="tel:8887249799" class="popup-cta-btn">CALL SUPPORT NOW</a>
+            <p class="popup-trust">Quick assistance • No forms • Talk to a real agent</p>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="nav">
+        <div class="container">
+            <div class="nav-content">
+                <a href="index.html" class="logo">
+                    <img src="logo.svg" alt="Bundlecoverage Logo" class="logo-icon">
+                    <span>Bundlecoverage</span>
+                </a>
+                <button class="mobile-menu-toggle" id="mobileMenuToggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                <ul class="nav-links" id="navLinks">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="how-it-works.html">How It Works</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="faq.html">FAQ</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="tel:8887249799" class="nav-cta">CALL NOW - (888) 724-9799</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-bg-gradient"></div>
+        <div class="hero-ambient-shapes">
+            <div class="ambient-blob blob-1"></div>
+            <div class="ambient-blob blob-2"></div>
+            <div class="ambient-blob blob-3"></div>
+        </div>
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-left">
+                    <div class="hero-badge">🎯 Independent Support Platform</div>
+                    <h1 class="hero-title">
+                        <span class="title-line">Internet Issues?</span>
+                        <span class="title-line accent">We Help You Fix It Fast.</span>
+                    </h1>
+                    <p class="hero-subtitle">Get guidance for WiFi problems, slow internet, cable outages, and setup issues — all from an independent assistance platform.</p>
+                    <div class="hero-cta-group">
+                        <a href="tel:8887249799" class="btn btn-primary btn-large">
+                            <span class="btn-glow"></span>
+                            📞 CALL NOW - (888) 724-9799
+                        </a>
+                        <a href="how-it-works.html" class="btn btn-outline btn-large">
+                            Learn How It Works →
+                        </a>
+                    </div>
+                    <div class="trust-indicators">
+                        <span>✓ No forms</span>
+                        <span>✓ Real humans</span>
+                        <span>✓ Quick guidance</span>
+                    </div>
+                    <div class="disclosure-badge">
+                        <span>Independent third-party assistance • Not an ISP • No brand affiliation</span>
+                    </div>
+                </div>
+                <div class="hero-right">
+                    <div class="hero-stats-grid">
+                        <div class="stat-card stat-large">
+                            <div class="stat-icon">⚡</div>
+                            <div class="stat-number">2.4K+</div>
+                            <div class="stat-label">Daily Assists</div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-icon">⭐</div>
+                            <div class="stat-number">4.8/5</div>
+                            <div class="stat-label">Rating</div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-icon">🕐</div>
+                            <div class="stat-number">&lt;2 min</div>
+                            <div class="stat-label">Avg Wait</div>
+                        </div>
+                        <div class="stat-card stat-wide">
+                            <div class="stat-status">
+                                <div class="status-pulse"></div>
+                                <span>Live Support Available Now</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Problem Snapshot Section -->
+    <section class="problem-snapshot">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">What We Solve</span>
+                <h2>Common Issues We Help With</h2>
+                <p>Real problems. Real solutions. Real fast.</p>
+            </div>
+            <div class="problem-cards-masonry">
+                <div class="problem-card-new problem-featured" data-animate="float">
+                    <div class="problem-card-bg"></div>
+                    <div class="problem-icon-new icon-wifi">
+                        <div class="icon-pulse"></div>
+                    </div>
+                    <h3>Slow WiFi</h3>
+                    <p>Buffering, lag, and connection drops</p>
+                    <div class="card-footer">
+                        <span class="help-tag">🔧 Quick Fix Available</span>
+                    </div>
+                </div>
+                <div class="problem-card-new" data-animate="float">
+                    <div class="problem-card-bg"></div>
+                    <div class="problem-icon-new icon-outage"></div>
+                    <h3>Internet Outage</h3>
+                    <p>Complete loss of connectivity</p>
+                </div>
+                <div class="problem-card-new" data-animate="float">
+                    <div class="problem-card-bg"></div>
+                    <div class="problem-icon-new icon-router"></div>
+                    <h3>Router Setup</h3>
+                    <p>Installation and configuration help</p>
+                </div>
+                <div class="problem-card-new problem-featured" data-animate="float">
+                    <div class="problem-card-bg"></div>
+                    <div class="problem-icon-new icon-streaming">
+                        <div class="icon-pulse"></div>
+                    </div>
+                    <h3>Streaming Issues</h3>
+                    <p>Quality problems and interruptions</p>
+                    <div class="card-footer">
+                        <span class="help-tag">📺 Expert Guidance</span>
+                    </div>
+                </div>
+                <div class="problem-card-new" data-animate="float">
+                    <div class="problem-card-bg"></div>
+                    <div class="problem-icon-new icon-cable"></div>
+                    <h3>Cable TV Errors</h3>
+                    <p>Signal issues and error codes</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How We Help Section -->
+    <section class="how-we-help">
+        <div class="section-bg-gradient"></div>
+        <div class="container">
+            <div class="section-header">
+                <h2>How We Help You</h2>
+                <p>A better way to get internet and cable support</p>
+            </div>
+            <div class="help-flow">
+                <div class="help-step" data-animate="reveal">
+                    <div class="step-visual">
+                        <div class="step-icon icon-understand"></div>
+                        <div class="connecting-line"></div>
+                    </div>
+                    <div class="step-content">
+                        <h3>Understand</h3>
+                        <p>We listen to your specific issue and gather context to provide relevant guidance.</p>
+                    </div>
+                </div>
+                <div class="help-step" data-animate="reveal">
+                    <div class="step-visual">
+                        <div class="step-icon icon-guide"></div>
+                        <div class="connecting-line"></div>
+                    </div>
+                    <div class="step-content">
+                        <h3>Guide</h3>
+                        <p>We walk you through troubleshooting steps and solutions tailored to your situation.</p>
+                    </div>
+                </div>
+                <div class="help-step" data-animate="reveal">
+                    <div class="step-visual">
+                        <div class="step-icon icon-assist"></div>
+                    </div>
+                    <div class="step-content">
+                        <h3>Assist</h3>
+                        <p>We provide ongoing support until your issue is resolved or properly escalated.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- What We Do/Don't Do Section -->
+    <section class="transparency-section">
+        <div class="ambient-overlay"></div>
+        <div class="container">
+            <div class="transparency-grid">
+                <div class="transparency-col do-col" data-animate="slide-in">
+                    <div class="col-header">
+                        <div class="header-icon do-icon"></div>
+                        <h2>What We Help With</h2>
+                    </div>
+                    <ul class="transparency-list">
+                        <li>Troubleshooting guidance for connectivity issues</li>
+                        <li>Help understanding error messages and codes</li>
+                        <li>Router and modem setup assistance</li>
+                        <li>WiFi optimization tips and strategies</li>
+                        <li>Cable TV and streaming problem resolution</li>
+                        <li>Plan comparison and provider research</li>
+                        <li>Bill review and explanation support</li>
+                    </ul>
+                </div>
+                <div class="transparency-col dont-col" data-animate="slide-in">
+                    <div class="col-header">
+                        <div class="header-icon dont-icon"></div>
+                        <h2>What We Never Claim</h2>
+                    </div>
+                    <ul class="transparency-list negative">
+                        <li>We are NOT your internet or cable provider</li>
+                        <li>We do NOT represent any ISP or telecom company</li>
+                        <li>We do NOT have access to your provider account</li>
+                        <li>We do NOT dispatch technicians directly</li>
+                        <li>We do NOT guarantee service upgrades or fixes</li>
+                        <li>We do NOT modify or process billing directly</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="independence-statement">
+                <p><strong>Bundlecoverage</strong> is an independent third-party service assistance provider. We are not affiliated with, authorized by, or endorsed by any internet, cable, or telecom service provider. We provide independent guidance and support only.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Independent Section -->
+    <section class="why-independent">
+        <div class="section-bg-blur"></div>
+        <div class="container">
+            <div class="section-header">
+                <h2>Why Independent Guidance Matters</h2>
+                <p>Unbiased support that puts your needs first</p>
+            </div>
+            <div class="story-blocks">
+                <div class="story-block" data-animate="reveal">
+                    <div class="story-visual">
+                        <div class="story-image image-1"></div>
+                    </div>
+                    <div class="story-content">
+                        <h3>No Corporate Scripts</h3>
+                        <p>We don't follow rigid corporate protocols. Our advisors adapt to your unique situation with flexible, practical guidance.</p>
+                    </div>
+                </div>
+                <div class="story-block reverse" data-animate="reveal">
+                    <div class="story-visual">
+                        <div class="story-image image-2"></div>
+                    </div>
+                    <div class="story-content">
+                        <h3>Truly Objective Advice</h3>
+                        <p>We're not trying to upsell you services or lock you into contracts. Our only goal is helping you resolve your issue.</p>
+                    </div>
+                </div>
+                <div class="story-block" data-animate="reveal">
+                    <div class="story-visual">
+                        <div class="story-image image-3"></div>
+                    </div>
+                    <div class="story-content">
+                        <h3>Human-First Support</h3>
+                        <p>Skip the automated phone trees and endless hold times. Connect with a real person who genuinely wants to help.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Rapid Help CTA Section -->
+    <section class="rapid-cta">
+        <div class="rapid-bg-gradient"></div>
+        <div class="rapid-ambient">
+            <div class="ambient-orb orb-1"></div>
+            <div class="ambient-orb orb-2"></div>
+        </div>
+        <div class="container">
+            <div class="rapid-content">
+                <h2>Need Quick Guidance?</h2>
+                <p>Connect with a support advisor in under 2 minutes</p>
+                <a href="tel:8887249799" class="btn btn-mega">
+                    <span class="mega-glow"></span>
+                    <span class="btn-icon">📞</span>
+                    <span class="btn-text">CALL NOW - (888) 724-9799</span>
+                </a>
+                <div class="rapid-trust">
+                    <span>⚡ Average response time: 90 seconds</span>
+                    <span>👥 24/7 availability</span>
+                    <span>🔒 Confidential assistance</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Frequently Asked Questions</h2>
+                <p>Quick answers to common questions</p>
+            </div>
+            <div class="faq-accordion">
+                <div class="faq-item" data-animate="fade-in">
+                    <button class="faq-question" onclick="toggleFaq(this)">
+                        <span>What exactly does Bundlecoverage do?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>We're an independent assistance platform that provides guidance for internet, cable, and connectivity issues. We help you troubleshoot problems, understand technical concepts, and navigate support options with your service providers.</p>
+                    </div>
+                </div>
+                <div class="faq-item" data-animate="fade-in">
+                    <button class="faq-question" onclick="toggleFaq(this)">
+                        <span>Are you affiliated with my internet or cable provider?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>No. We are completely independent and not affiliated with, authorized by, or endorsed by any ISP or cable company. We provide unbiased third-party assistance only.</p>
+                    </div>
+                </div>
+                <div class="faq-item" data-animate="fade-in">
+                    <button class="faq-question" onclick="toggleFaq(this)">
+                        <span>How much does your service cost?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Our service fees vary based on the type and complexity of assistance provided. Pricing is disclosed upfront before any service begins. Initial consultations help us understand your needs and provide transparent cost information.</p>
+                    </div>
+                </div>
+                <div class="faq-item" data-animate="fade-in">
+                    <button class="faq-question" onclick="toggleFaq(this)">
+                        <span>Can you access my provider account or change my billing?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>No. We do not have access to your service provider accounts and cannot make changes to your billing, services, or account settings. We provide guidance to help you navigate these processes yourself.</p>
+                    </div>
+                </div>
+                <div class="faq-item" data-animate="fade-in">
+                    <button class="faq-question" onclick="toggleFaq(this)">
+                        <span>What if my issue requires a technician visit?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>If we determine your issue requires professional on-site service, we'll guide you through the process of scheduling a technician through your service provider. We can help you prepare for the visit and understand what to expect.</p>
+                    </div>
+                </div>
+                <div class="faq-item" data-animate="fade-in">
+                    <button class="faq-question" onclick="toggleFaq(this)">
+                        <span>Is support available 24/7?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Yes! Our support advisors are available around the clock to assist with your internet and cable issues, regardless of the time or day.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="faq-cta">
+                <p>Still have questions? <a href="contact.html">Contact us</a> or <a href="tel:8887249799">call now - (888) 724-9799</a></p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Final Conversion Footer -->
+    <section class="conversion-footer">
+        <div class="conversion-bg"></div>
+        <div class="container">
+            <div class="conversion-content">
+                <h2>Speak to a Real Support Advisor Now</h2>
+                <p>Don't let internet or cable issues disrupt your day. Get expert guidance in minutes.</p>
+                <a href="tel:8887249799" class="btn btn-conversion">
+                    <span class="conversion-pulse"></span>
+                    📞 CALL NOW - (888) 724-9799
+                </a>
+                <div class="conversion-features">
+                    <div class="feature-item">
+                        <div class="feature-icon">⚡</div>
+                        <span>Fast Response</span>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon">🎯</div>
+                        <span>Expert Guidance</span>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon">💯</div>
+                        <span>Independent Advice</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="footer-logo">
+                        <img src="logo.svg" alt="Bundlecoverage Logo" class="logo-icon">
+                        <span>Bundlecoverage</span>
+                    </div>
+                    <p>Independent internet and cable assistance platform providing unbiased guidance and support.</p>
+                    <div class="footer-social">
+                        <a href="#" aria-label="Facebook">f</a>
+                        <a href="#" aria-label="Twitter">𝕏</a>
+                        <a href="#" aria-label="LinkedIn">in</a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="how-it-works.html">How It Works</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="faq.html">FAQ</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Legal</h4>
+                    <ul>
+                        <li><a href="privacy.html">Privacy Policy</a></li>
+                        <li><a href="terms.html">Terms & Conditions</a></li>
+                        <li><a href="refund.html">Refund Policy</a></li>
+                        <li><a href="disclaimer.html">Disclaimer</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Get Support</h4>
+                    <p class="footer-phone">📞 (888) 724-9799</p>
+                    <p>Available 24/7</p>
+                    <a href="tel:8887249799" class="btn btn-small">CALL NOW - (888) 724-9799</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <div class="footer-disclaimer">
+                    <p><strong>Important Disclosure:</strong> Bundlecoverage is an independent third-party service assistance provider. We are not affiliated with, authorized by, or endorsed by any internet, cable, or telecom service provider. All trademarks belong to their respective owners.</p>
+                </div>
+                <p class="footer-copyright">&copy; 2026 Bundlecoverage. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
